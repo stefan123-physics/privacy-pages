@@ -1,6 +1,6 @@
 # Privacy pages for apps
 
-Static privacy policies for the apps published by RaimonVibe. Plain HTML and one
+Static privacy policies for the apps published by Stefan. Plain HTML and one
 stylesheet, with no build step and no web fonts or scripts, so the pages make no
 third-party requests.
 
