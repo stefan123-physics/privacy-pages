@@ -7,6 +7,7 @@ third-party requests.
 | App | Page |
 |---|---|
 | Gloss: Beautiful Words (`com.raimonvibe.beautiful_words`) | `/gloss/privacy/` |
+| Wonders and Hope (`com.raimonvibe.wonders`) | `/wonders-and-hope/privacy/` |
 
 ## Adding an app
 
