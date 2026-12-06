@@ -8,6 +8,7 @@ third-party requests.
 |---|---|
 | Animal Guesses (`com.raimonvibe.animalguesses2`) | `/animal-guesses/privacy/` |
 | Gloss: Beautiful Words (`com.raimonvibe.beautiful_words`) | `/gloss/privacy/` |
+| Music Guesses (`com.raimonvibe.musicguesses`) | `/music-guesses/privacy/` |
 | Wonders and Hope (`com.raimonvibe.wonders`) | `/wonders-and-hope/privacy/` |
 
 ## Adding an app
