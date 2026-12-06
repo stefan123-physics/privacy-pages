@@ -1,0 +1,29 @@
+# Privacy pages for apps
+
+Static privacy policies for the apps published by RaimonVibe. Plain HTML and one
+stylesheet, with no build step and no web fonts or scripts, so the pages make no
+third-party requests.
+
+| App | Page |
+|---|---|
+| Gloss: Beautiful Words (`com.raimonvibe.beautiful_words`) | `/gloss/privacy/` |
+
+## Adding an app
+
+1. Copy `gloss/privacy/index.html` to `<app>/privacy/index.html` and rewrite it for that app.
+2. Add a line for it to the list in `index.html`.
+
+## Preview locally
+
+```bash
+npx serve .
+```
+
+Then open http://localhost:3000/gloss/privacy/.
+
+## Deploy
+
+Import the GitHub repository in Vercel. Set **Framework Preset** to **Other**, and leave the
+build command and output directory empty. The policy is then at
+`https://<project>.vercel.app/gloss/privacy/`. That is the URL to give Google Play Console and
+the Google Cloud OAuth consent screen.

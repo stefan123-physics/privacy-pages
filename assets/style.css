@@ -1,0 +1,115 @@
+/* One stylesheet for every app's privacy page. No web fonts on purpose:
+   a privacy page should not make a request to a third party to be read. */
+
+:root {
+  --ink: #2b2118;
+  --muted: #6b5a47;
+  --accent: #896026;
+  --rule: #e4d9c6;
+  --page: #faf6ee;
+  --card: #ffffff;
+  --code: #f1e9da;
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ink: #efe6d6;
+    --muted: #b8a88f;
+    --accent: #d9a85a;
+    --rule: #3a3026;
+    --page: #17120d;
+    --card: #211a13;
+    --code: #2c231a;
+  }
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--ink);
+  font-family: Georgia, "Iowan Old Style", "Palatino Linotype", Palatino, serif;
+  font-size: 1.0625rem;
+  line-height: 1.65;
+}
+
+main {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 2.5rem 1.25rem 4rem;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--rule);
+  border-radius: 14px;
+  padding: 2rem 1.75rem;
+}
+
+@media (max-width: 480px) {
+  main { padding: 1.25rem 0.75rem 3rem; }
+  .card { padding: 1.5rem 1.1rem; }
+}
+
+.eyebrow {
+  margin: 0 0 0.25rem;
+  color: var(--accent);
+  font-size: 0.8rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 0 0 1.5rem;
+  font-size: 2rem;
+  line-height: 1.2;
+}
+
+h2 {
+  margin: 2.25rem 0 0.75rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--rule);
+  font-size: 1.35rem;
+  line-height: 1.3;
+}
+
+h3 {
+  margin: 1.5rem 0 0.5rem;
+  font-size: 1.1rem;
+}
+
+a { color: var(--accent); text-underline-offset: 0.15em; }
+a:hover { text-decoration-thickness: 2px; }
+
+ul { padding-left: 1.25rem; }
+li { margin: 0.35rem 0; }
+
+code {
+  background: var(--code);
+  border-radius: 4px;
+  padding: 0.05em 0.35em;
+  font-size: 0.9em;
+  word-break: break-all;
+}
+
+.meta { color: var(--muted); }
+
+.app-list { list-style: none; padding: 0; }
+.app-list li {
+  border: 1px solid var(--rule);
+  border-radius: 10px;
+  padding: 0.9rem 1rem;
+  margin: 0.75rem 0;
+}
+.app-list a { font-weight: bold; }
+
+footer {
+  margin-top: 2rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+  text-align: center;
+}
